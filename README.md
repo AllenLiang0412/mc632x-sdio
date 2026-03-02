@@ -1,2 +1,1 @@
-# mc632x-sdio
-633x
+mc632x的sdio输出打印txt文件测试代码，依赖于bsp_demo
